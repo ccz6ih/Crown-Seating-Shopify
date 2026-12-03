@@ -250,9 +250,36 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {}
+                },
+                "text_contact": {
+                  "type": "text",
+                  "name": "Contact",
+                  "settings": {
+                    "text": "<h3>Talk to us</h3><p><a href=\"tel:3036931104\" title=\"Call Crown Seating\">(303) 693-1104</a><br/>Toll-free <a href=\"tel:8004174122\" title=\"Call Crown Seating toll-free\">(800) 417-4122</a><br/><a href=\"mailto:info@crownseating.com\" title=\"Email Crown Seating\">info@crownseating.com</a></p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 12,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
                 }
               },
               "block_order": [
+                "text_contact",
                 "text_BRfABw",
                 "email_signup_HefQpJ"
               ]

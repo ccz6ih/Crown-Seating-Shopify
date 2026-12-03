@@ -79,7 +79,7 @@
             "text_jrgQcg": {
               "type": "text",
               "settings": {
-                "text": "<h3>Please call us at <a href=\"tel:3036931104\" title=\"tel:3036931104\">(303)693-1104.</a><br/><br/></h3>",
+                "text": "<h3>Please call us at <a href=\"tel:3036931104\" title=\"Call Crown Seating\">(303) 693-1104</a></h3><p>Toll-free: <a href=\"tel:8004174122\" title=\"Call Crown Seating toll-free\">(800) 417-4122</a><br/>Email: <a href=\"mailto:info@crownseating.com\" title=\"Email Crown Seating\">info@crownseating.com</a></p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "center",
